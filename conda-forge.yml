@@ -1,5 +1,5 @@
 bot:
-  inspection: update-grayskull
+  inspection: update
 conda_build_tool: rattler-build
 conda_forge_output_validation: true
 conda_install_tool: pixi
